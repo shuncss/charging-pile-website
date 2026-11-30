@@ -1,4 +1,4 @@
-# 闪充能源 SHUNX · 充电桩官网
+# 小应科技 XIAOYING TECH · 充电桩官网
 
 新能源汽车智慧充电解决方案官网，纯静态站点（HTML / CSS / JavaScript），通过 GitHub Actions 自动部署到 GitHub Pages。
 
@@ -48,7 +48,7 @@ python3 -m http.server 8000
 
 - 改文案：直接编辑 `index.html`
 - 改配色：编辑 `css/style.css` 顶部的 `:root` 变量
-- 改联系方式：搜索 `index.html` 中的 `400-888-6688` 和 `hello@shunx.com`
+- 改联系方式：搜索 `index.html` 中的 `400-888-6688` 和 `hello@xiaoyingtech.com`
 
 ## ⚠️ 注意事项
 
